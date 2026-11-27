@@ -19,10 +19,11 @@
         </div>
     </form>
     <div class="mb-3">
-        <a>
-            <button type="submit" class="btn btn-primary" href="account.php">Войти</button>
-            <button type="submit" class="btn btn-secondary" href="index.php">Отмена</button>
-        </a>
+        <a button type="submit" class="btn btn-primary" href="account.php">Войти</a>
+        <a button type="submit" class="btn btn-secondary" href="index.php">Отмена</a>
+    </div>
+    <div class="mb-3">
+        <a href="registr.php">Еще не зарегистрированы? Регистрация</a>
     </div>
   </div>
 </div>

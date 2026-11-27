@@ -34,10 +34,8 @@
         </div>
     </form>
     <div class="mb-3">
-        <a>
-            <button type="submit" class="btn btn-primary" href="account.php">Зарегистрироваться</button>
-            <button type="submit" class="btn btn-secondary" href="login.php">Отмена</button>
-        </a>
+        <a button type="submit" class="btn btn-primary" href="account.php">Зарегистрироваться</a>
+        <a button type="submit" class="btn btn-secondary" href="login.php">Отмена</a>
     </div>
   </div>
 </div>
